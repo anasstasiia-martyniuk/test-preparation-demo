@@ -37,7 +37,7 @@ body {
     background: var(--pink-bg);
     color: var(--text);
 
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Jost", sans-serif;
     line-height: 1.6;
 }
 
